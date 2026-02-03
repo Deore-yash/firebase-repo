@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "yash-deore",
-      "description": "Yash Deore standing in a bright hallway with white columns",
-      "imageUrl": "https://storage.googleapis.com/aif-studioui-prod-request-image-ba595425-a1c7-4318-91c6-1262d9f78307/clxnl53h2000108l2364a511x.png",
-      "imageHint": "man hallway"
+      "description": "A placeholder image for Yash Deore",
+      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzAwNzk1MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
     }
   ]
 }
