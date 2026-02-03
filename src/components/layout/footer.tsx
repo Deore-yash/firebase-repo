@@ -1,13 +1,14 @@
-import { Code, Github, Linkedin, Mail } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 import Link from 'next/link';
 import { siteConfig } from '@/lib/data';
+import { Logo } from '@/components/logo';
 
 export default function SiteFooter() {
   return (
     <footer className="w-full border-t bg-accent dark:bg-accent/50">
       <div className="container flex flex-col items-center justify-between gap-4 py-10 md:h-24 md:flex-row md:py-0">
         <div className="flex flex-col items-center gap-4 px-8 md:flex-row md:gap-2 md:px-0">
-          <Code className="hidden h-6 w-6 md:inline-block text-primary" />
+          <Logo className="hidden md:inline-block" />
           <p className="text-center text-sm leading-loose md:text-left">
             &copy; {new Date().getFullYear()} Yash Deore. All rights reserved.
           </p>

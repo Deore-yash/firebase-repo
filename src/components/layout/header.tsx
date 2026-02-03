@@ -3,13 +3,14 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { Menu, Code, Mountain } from 'lucide-react';
+import { Menu } from 'lucide-react';
 
 import { cn } from '@/lib/utils';
 import { navLinks } from '@/lib/data';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { ThemeToggle } from '@/components/theme-toggle';
+import { Logo } from '@/components/logo';
 
 export default function SiteHeader() {
   const [isScrolled, setIsScrolled] = React.useState(false);
@@ -35,7 +36,7 @@ export default function SiteHeader() {
       <div className="container flex h-16 items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <Code className="h-6 w-6 text-primary" />
+            <Logo />
             <span className="font-bold font-headline">Yash Deore</span>
           </Link>
         </div>
@@ -71,7 +72,7 @@ export default function SiteHeader() {
               <div className="flex flex-col h-full">
                 <div className="my-4">
                   <Link href="/" className="mr-6 flex items-center space-x-2" onClick={() => setOpen(false)}>
-                    <Code className="h-6 w-6 text-primary" />
+                    <Logo />
                     <span className="font-bold font-headline">Yash Deore</span>
                   </Link>
                 </div>
