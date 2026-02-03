@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "yash-deore",
+      "description": "Professional headshot of Yash Deore",
+      "imageUrl": "https://images.unsplash.com/photo-1769636930047-4478f12cf430?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMG1hbnxlbnwwfHx8fDE3NzAwNjI0NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional headshot man"
+    }
+  ]
 }
