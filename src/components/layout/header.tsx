@@ -29,14 +29,14 @@ export default function SiteHeader() {
       className={cn(
         'sticky top-0 z-50 w-full border-b border-transparent transition-all duration-300',
         isScrolled
-          ? 'border-border/40 bg-background/95 backdrop-blur-sm'
+          ? 'border-border/40 bg-background/95 backdrop-blur-sm shadow-md'
           : 'bg-transparent'
       )}
     >
       <div className="container flex h-16 items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <Logo />
+            <Logo className="transition-transform duration-300 hover:rotate-12" />
             <span className="font-bold font-headline">Yash Deore</span>
           </Link>
         </div>
@@ -46,7 +46,7 @@ export default function SiteHeader() {
             <Link
               key={link.href}
               href={link.href}
-              className="transition-colors hover:text-primary"
+              className="transform transition-colors duration-300 hover:text-primary hover:scale-110"
             >
               {link.label}
             </Link>
@@ -82,7 +82,7 @@ export default function SiteHeader() {
                       key={link.href}
                       href={link.href}
                       onClick={() => setOpen(false)}
-                      className="transition-colors hover:text-primary"
+                      className="transform transition-colors duration-300 hover:text-primary hover:scale-110"
                     >
                       {link.label}
                     </Link>
