@@ -7,17 +7,29 @@ import SiteHeader from '@/components/layout/header';
 import SiteFooter from '@/components/layout/footer';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://yash-deore-portfolio.com'),
   title: 'Yash Deore | Aspiring Web Developer',
   description: 'Personal portfolio of Yash Deore, an aspiring web developer, tech enthusiast, and community builder from Nashik, India.',
   openGraph: {
     title: 'Yash Deore | Aspiring Web Developer',
     description: 'Personal portfolio of Yash Deore, an aspiring web developer, tech enthusiast, and community builder from Nashik, India.',
+    url: 'https://yash-deore-portfolio.com',
+    siteName: 'Yash Deore Portfolio',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'Yash Deore Portfolio'
+      }
+    ],
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Yash Deore | Aspiring Web Developer',
     description: 'Personal portfolio of Yash Deore, an aspiring web developer, tech enthusiast, and community builder from Nashik, India.',
+     images: ['/twitter-image.png'],
   },
 };
 
