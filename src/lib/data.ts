@@ -9,6 +9,9 @@ import {
   NodeIcon,
   FirebaseIcon,
   GitIcon,
+  TypeScriptIcon,
+  MongoDbIcon,
+  ExpressIcon,
 } from '@/components/tech-icon';
 
 export const siteConfig = {
@@ -33,13 +36,14 @@ export const navLinks = [
 
 export const aboutMe = {
   intro:
-    "I'm an aspiring web developer based in Nashik, India, with a passion for building beautiful and functional websites. I love exploring new technologies, solving complex problems, and contributing to open-source and community projects.",
+    "Hello there! I'm Yash, a passionate and driven web developer from Nashik, India. My fascination with the digital world began at a young age, and it has since blossomed into a career dedicated to crafting beautiful, functional, and user-centric websites and applications. I thrive on exploring new technologies, dissecting complex problems, and making meaningful contributions to the open-source community.",
   summary:
-    'My journey into tech started with a curiosity for how things work on the internet. Since then, I have been honing my skills in front-end and back-end development, constantly learning and growing. I am a strong believer in community and have actively participated in workshops and events with Google Developer Groups.',
+    "My journey into the world of technology was sparked by an insatiable curiosity for how the internet works. This curiosity has propelled me to continuously hone my skills in both front-end and back-end development. I am not just a developer; I am a lifelong learner. I'm a firm believer in the power of community and have been an active member of Google Developer Groups, where I've had the privilege of organizing and participating in numerous workshops and events. I am now seeking opportunities to apply my skills and passion to real-world projects and contribute to a forward-thinking team.",
   stats: [
     { label: 'Years Learning', value: '2+' },
     { label: 'Projects Completed', value: '10+' },
     { label: 'GitHub Contributions', value: '500+' },
+    { label: 'Community Events', value: '15+' },
   ],
 };
 
@@ -47,10 +51,13 @@ export const skills = [
   { name: 'HTML5', icon: HtmlIcon },
   { name: 'CSS3', icon: CssIcon },
   { name: 'JavaScript', icon: JsIcon },
+  { name: 'TypeScript', icon: TypeScriptIcon },
   { name: 'React', icon: ReactIcon },
   { name: 'Next.js', icon: NextjsIcon },
   { name: 'Tailwind CSS', icon: TailwindIcon },
   { name: 'Node.js', icon: NodeIcon },
+  { name: 'Express.js', icon: ExpressIcon },
+  { name: 'MongoDB', icon: MongoDbIcon },
   { name: 'Firebase', icon: FirebaseIcon },
   { name: 'Git', icon: GitIcon },
 ];
@@ -73,6 +80,13 @@ export const projects = [
     liveUrl: '#',
   },
   {
+    title: 'Task Management App',
+    description: 'A simple and intuitive task management application to help users organize their daily tasks, set priorities, and track progress.',
+    techStack: ['React', 'Firebase', 'Chakra UI'],
+    githubUrl: 'https://github.com/yashdeore/task-manager',
+    liveUrl: 'https://yash-task-manager.example.com',
+  },
+  {
     title: 'Weather App',
     description:
       'A simple and clean weather application that provides real-time weather data for any city using the OpenWeatherMap API.',
@@ -83,13 +97,20 @@ export const projects = [
 ];
 
 export const experience = [
-  {
+    {
     type: 'Education',
     title: 'Bachelor of Engineering in Computer Science',
     institution: 'University of Pune',
     period: '2020 - 2024',
     description:
       'Focused on core computer science subjects including Data Structures, Algorithms, and Web Development.',
+  },
+  {
+    type: 'Work',
+    title: 'Front-End Developer Intern',
+    institution: 'Tech Solutions Inc.',
+    period: 'Summer 2023',
+    description: 'Worked on the redesign of the company\'s main dashboard using React and TypeScript. Implemented new features, fixed bugs, and improved the overall user experience under the guidance of senior developers.',
   },
   {
     type: 'Community',

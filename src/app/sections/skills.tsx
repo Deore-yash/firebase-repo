@@ -14,7 +14,7 @@ export default function Skills() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 py-12">
+        <div className="mx-auto grid max-w-5xl grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 py-12">
           {skills.map((skill, index) => (
             <AnimateOnScroll key={skill.name} delay={`${index * 50}ms`}>
                 <div className="group flex flex-col items-center justify-center gap-2 p-4 rounded-lg border bg-card hover:bg-accent/50 dark:hover:bg-accent/80 transition-colors h-full">

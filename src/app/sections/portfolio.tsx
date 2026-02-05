@@ -18,7 +18,7 @@ export default function Portfolio() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid gap-6 py-12 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto grid gap-6 py-12 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
           {projects.map((project, index) => (
             <AnimateOnScroll key={project.title} delay={`${index * 100}ms`}>
               <Card className="flex flex-col h-full shadow-md hover:shadow-xl transition-shadow duration-300">
