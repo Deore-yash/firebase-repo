@@ -16,7 +16,7 @@ import {
 
 export const siteConfig = {
   name: 'Yash Deore',
-  title: 'Aspiring Web Developer | Tech Enthusiast | Community Builder',
+  title: 'Electronics and Computer Student | Aspiring Web Developer',
   location: 'Nashik, Maharashtra, India',
   email: 'yashdeore@example.com',
   socials: {
@@ -36,9 +36,9 @@ export const navLinks = [
 
 export const aboutMe = {
   intro:
-    "Hello there! I'm Yash, a passionate and driven web developer from Nashik, India. My fascination with the digital world began at a young age, and it has since blossomed into a career dedicated to crafting beautiful, functional, and user-centric websites and applications. I thrive on exploring new technologies, dissecting complex problems, and making meaningful contributions to the open-source community.",
+    "Hello there! I'm Yash, a passionate and driven Electronics and Computer student from Nashik, India. My fascination with technology began at a young age, and it has since blossomed into a dedication to understanding both hardware and software. I thrive on exploring new technologies, from low-level electronics to high-level web applications.",
   summary:
-    "My journey into the world of technology was sparked by an insatiable curiosity for how the internet works. This curiosity has propelled me to continuously hone my skills in both front-end and back-end development. I am not just a developer; I am a lifelong learner. I'm a firm believer in the power of community and have been an active member of Google Developer Groups, where I've had the privilege of organizing and participating in numerous workshops and events. I am now seeking opportunities to apply my skills and passion to real-world projects and contribute to a forward-thinking team.",
+    "My journey is a blend of circuits and code. I'm currently pursuing my degree in Electronics and Computer Engineering, which gives me a unique perspective on how digital products are built from the ground up. While I enjoy diving into web development with technologies like React and Next.js, I also have a strong foundation in electronics. I'm a firm believer in the power of community and have been an active member of Google Developer Groups, where I've had the privilege of organizing and participating in numerous workshops and events. I am now seeking opportunities to apply my diverse skills to real-world projects and contribute to a forward-thinking team.",
   stats: [
     { label: 'Years Learning', value: '2+' },
     { label: 'Projects Completed', value: '10+' },
@@ -99,11 +99,11 @@ export const projects = [
 export const experience = [
     {
     type: 'Education',
-    title: 'Bachelor of Engineering in Computer Science',
+    title: 'Bachelor of Engineering in Electronics and Computer Engineering',
     institution: 'University of Pune',
     period: '2020 - 2024',
     description:
-      'Focused on core computer science subjects including Data Structures, Algorithms, and Web Development.',
+      'Studying a mix of hardware and software, from digital logic design and microcontrollers to data structures, algorithms, and web development.',
   },
   {
     type: 'Work',
