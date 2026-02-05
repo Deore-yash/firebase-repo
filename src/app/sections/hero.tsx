@@ -17,13 +17,10 @@ export default function Hero() {
             </p>
             <p className="text-sm text-muted-foreground">{siteConfig.location}</p>
           </div>
-          <div className="flex flex-col gap-2 min-[400px]:flex-row">
+          <div className="flex justify-center gap-2 min-[400px]:flex-row">
             <Link href="#portfolio">
               <Button size="lg">View Work</Button>
             </Link>
-            <a href="/Yash_Deore_Resume.pdf" download>
-              <Button size="lg" variant="secondary">Download Resume</Button>
-            </a>
           </div>
         </div>
       </AnimateOnScroll>

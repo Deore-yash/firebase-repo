@@ -13,22 +13,11 @@ export const metadata: Metadata = {
     title: 'Yash Deore | Aspiring Web Developer',
     description: 'Personal portfolio of Yash Deore, an aspiring web developer, tech enthusiast, and community builder from Nashik, India.',
     type: 'website',
-    url: 'https://yash-deore-portfolio.com', // Replace with actual URL
-    images: [
-      {
-        url: '/og-image.png', // Replace with actual OG image path
-        width: 1200,
-        height: 630,
-        alt: 'Yash Deore Portfolio',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Yash Deore | Aspiring Web Developer',
     description: 'Personal portfolio of Yash Deore, an aspiring web developer, tech enthusiast, and community builder from Nashik, India.',
-    // creator: '@yashdeore', // Replace with actual Twitter handle
-    images: ['/twitter-image.png'], // Replace with actual Twitter image path
   },
 };
 

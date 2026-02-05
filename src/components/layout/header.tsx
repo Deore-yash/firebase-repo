@@ -54,9 +54,6 @@ export default function SiteHeader() {
         </nav>
 
         <div className="flex flex-1 items-center justify-end space-x-2">
-            <a href="/Yash_Deore_Resume.pdf" download>
-                <Button className="hidden sm:inline-flex" >Download Resume</Button>
-            </a>
           <ThemeToggle />
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
@@ -87,11 +84,6 @@ export default function SiteHeader() {
                       {link.label}
                     </Link>
                   ))}
-                </div>
-                 <div className="mt-auto">
-                    <a href="/Yash_Deore_Resume.pdf" download>
-                        <Button className="w-full">Download Resume</Button>
-                    </a>
                 </div>
               </div>
             </SheetContent>

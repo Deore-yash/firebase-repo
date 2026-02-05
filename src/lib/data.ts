@@ -18,10 +18,10 @@ export const siteConfig = {
   name: 'Yash Deore',
   title: 'Electronics and Computer Student | Aspiring Web Developer',
   location: 'Nashik, Maharashtra, India',
-  email: 'yashdeore@example.com',
+  email: '#',
   socials: {
-    github: 'https://github.com/yashdeore',
-    linkedin: 'https://linkedin.com/in/yashdeore',
+    github: '#',
+    linkedin: '#',
   },
 };
 
@@ -68,31 +68,31 @@ export const projects = [
     description:
       'A full-featured e-commerce website with product listings, user authentication, and a shopping cart, built with the MERN stack.',
     techStack: ['React', 'Node.js', 'Express', 'MongoDB'],
-    githubUrl: 'https://github.com/yashdeore/ecommerce',
-    liveUrl: 'https://yash-ecommerce.example.com',
+    githubUrl: '#',
+    liveUrl: '#',
   },
   {
     title: 'Portfolio Website',
     description:
       'My personal portfolio site (the one you are looking at!) built with Next.js and Tailwind CSS to showcase my skills and projects.',
     techStack: ['Next.js', 'Tailwind CSS', 'TypeScript'],
-    githubUrl: 'https://github.com/yashdeore/portfolio-nextjs',
+    githubUrl: '#',
     liveUrl: '#',
   },
   {
     title: 'Task Management App',
     description: 'A simple and intuitive task management application to help users organize their daily tasks, set priorities, and track progress.',
     techStack: ['React', 'Firebase', 'Chakra UI'],
-    githubUrl: 'https://github.com/yashdeore/task-manager',
-    liveUrl: 'https://yash-task-manager.example.com',
+    githubUrl: '#',
+    liveUrl: '#',
   },
   {
     title: 'Weather App',
     description:
       'A simple and clean weather application that provides real-time weather data for any city using the OpenWeatherMap API.',
     techStack: ['React', 'API Integration'],
-    githubUrl: 'https://github.com/yashdeore/weather-app',
-    liveUrl: 'https://yash-weather.example.com',
+    githubUrl: '#',
+    liveUrl: '#',
   },
 ];
 
