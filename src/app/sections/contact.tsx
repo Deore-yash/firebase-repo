@@ -1,6 +1,6 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useFormStatus, useFormState } from 'react-dom';
 import { useEffect, useRef } from 'react';
 import { useToast } from "@/hooks/use-toast";
 import { submitContactForm } from '../actions';
@@ -13,7 +13,6 @@ import { Label } from '@/components/ui/label';
 import { siteConfig } from '@/lib/data';
 import { Github, Linkedin, Mail } from 'lucide-react';
 import Link from 'next/link';
-import { cn } from '@/lib/utils';
 
 
 function SubmitButton() {
@@ -29,6 +28,7 @@ function SubmitButton() {
 export default function Contact() {
   const initialState = { message: '', errors: {}, success: false };
   const [state, dispatch] = useFormState(submitContactForm, initialState);
+
   const { toast } = useToast();
   const formRef = useRef<HTMLFormElement>(null);
   
