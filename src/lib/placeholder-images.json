@@ -5,6 +5,54 @@
       "description": "A placeholder image for Yash Deore",
       "imageUrl": "https://images.unsplash.com/photo-1548449112-96a38a643324?w=400&h=400&fit=crop&q=80",
       "imageHint": "man portrait"
+    },
+    {
+      "id": "github-actions",
+      "description": "A placeholder for the GitHub Actions project",
+      "imageUrl": "https://images.unsplash.com/photo-1706977535940-cfbec2b61ec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9qZWN0JTIwYXV0b21hdGlvbnxlbnwwfHx8fDE3NzA2NTQ1Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "project automation"
+    },
+    {
+      "id": "ecommerce-platform",
+      "description": "A placeholder for the E-Commerce project",
+      "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvbmxpbmUlMjBzdG9yZXxlbnwwfHx8fDE3NzA2NDIwOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "online store"
+    },
+    {
+      "id": "portfolio-website",
+      "description": "A placeholder for the Portfolio project",
+      "imageUrl": "https://images.unsplash.com/photo-1762330915716-69ffffeeee95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb25hbCUyMHdlYnNpdGV8ZW58MHx8fHwxNzcwNjU0NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "personal website"
+    },
+    {
+      "id": "task-manager",
+      "description": "A placeholder for the Task Manager project",
+      "imageUrl": "https://images.unsplash.com/photo-1649918985790-d40ba94584c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaGVja2xpc3QlMjB0b2RvfGVufDB8fHx8MTc3MDY1NDU3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "checklist todo"
+    },
+    {
+      "id": "health-tracker",
+      "description": "A placeholder for the Health Tracker project",
+      "imageUrl": "https://images.unsplash.com/photo-1706550632537-075814d09db1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmaXRuZXNzJTIwY2hhcnR8ZW58MHx8fHwxNzcwNjU0NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness chart"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Avatar for first testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1542596768-5d1d21f1cf98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc3MDU2NTcyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Avatar for second testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzA1ODIyNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Avatar for third testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1645246913005-bef6f2f2121f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWFtJTIwbGVhZHxlbnwwfHx8fDE3NzA2NTQ1Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team lead"
     }
   ]
 }

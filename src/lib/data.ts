@@ -31,6 +31,7 @@ export const navLinks = [
   { href: '#skills', label: 'Skills' },
   { href: '#portfolio', label: 'Portfolio' },
   { href: '#experience', label: 'Resume' },
+  { href: '#testimonials', label: 'Testimonials' },
   { href: '#contact', label: 'Contact' },
 ];
 
@@ -71,6 +72,7 @@ export const projects = [
     techStack: ['GitHub Actions', 'YAML', 'CI/CD'],
     githubUrl: 'https://github.com/yashdeore/actions-demo',
     liveUrl: 'https://github.com/yashdeore/actions-demo',
+    imageId: 'github-actions'
   },
   {
     title: 'E-Commerce Platform',
@@ -79,6 +81,7 @@ export const projects = [
     techStack: ['React', 'Node.js', 'Express', 'MongoDB'],
     githubUrl: 'https://github.com/yashdeore/ecommerce',
     liveUrl: 'https://github.com/yashdeore/ecommerce',
+    imageId: 'ecommerce-platform'
   },
   {
     title: 'Portfolio Website',
@@ -87,6 +90,7 @@ export const projects = [
     techStack: ['Next.js', 'Tailwind CSS', 'TypeScript'],
     githubUrl: 'https://github.com/yashdeore/portfolio-nextjs',
     liveUrl: 'https://github.com/yashdeore/portfolio-nextjs',
+    imageId: 'portfolio-website'
   },
   {
     title: 'Task Management App',
@@ -94,6 +98,7 @@ export const projects = [
     techStack: ['React', 'Firebase', 'Chakra UI'],
     githubUrl: 'https://github.com/yashdeore/task-manager',
     liveUrl: 'https://github.com/yashdeore/task-manager',
+    imageId: 'task-manager'
   },
   {
     title: 'Health Tracker Web',
@@ -102,6 +107,7 @@ export const projects = [
     techStack: ['React', 'Chart.js', 'Firebase'],
     githubUrl: 'https://github.com/yashdeore/health-tracker',
     liveUrl: 'https://github.com/yashdeore/health-tracker',
+    imageId: 'health-tracker'
   },
 ];
 
@@ -126,8 +132,7 @@ export const experience = [
     title: 'App Development Showcase',
     institution: 'GDG Nashik',
     period: '2024',
-    description:
-      'Took a leading role in an app development showcase at GDG Nashik, where I demonstrated rapid application development by building and presenting a live, functional application using Firebase Studio. This highlighted my ability to quickly prototype and deliver solutions in a dynamic setting.',
+    description: 'Took a leading role in an app development showcase at GDG Nashik, where I demonstrated rapid application development by building and presenting a live, functional application using Firebase Studio. This highlighted my ability to quickly prototype and deliver solutions in a dynamic setting.',
   },
   {
     type: 'Community',
@@ -136,5 +141,26 @@ export const experience = [
     period: '2024',
     description:
       'Collaborated in a team to build a prototype for a real-world problem statement, honing skills in teamwork, problem-solving, and rapid development.',
+  },
+];
+
+export const testimonials = [
+  {
+    quote: "Yash's ability to quickly grasp complex concepts and apply them to real-world problems is truly impressive. He was a key player in our recent hackathon, and his contributions were invaluable.",
+    name: "Alex Johnson",
+    title: "Lead Developer, Innovatech",
+    avatarId: "testimonial-1",
+  },
+  {
+    quote: "I had the pleasure of mentoring Yash during the app development showcase. His presentation was polished, and the application he built with Firebase Studio was both functional and well-designed. He has a bright future ahead.",
+    name: "Samantha Lee",
+    title: "Community Organizer, GDG",
+    avatarId: "testimonial-2",
+  },
+  {
+    quote: "Working with Yash on our e-commerce project was a fantastic experience. His dedication and problem-solving skills ensured we met all our deadlines. He's a reliable and talented developer.",
+    name: "Michael Chen",
+    title: "Project Partner",
+    avatarId: "testimonial-3",
   },
 ];

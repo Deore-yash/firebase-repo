@@ -5,6 +5,8 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { projects } from '@/lib/data';
 import { Github, ExternalLink } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Portfolio() {
   return (
@@ -18,32 +20,48 @@ export default function Portfolio() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid gap-6 py-12 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
-          {projects.map((project, index) => (
-            <AnimateOnScroll key={project.title} delay={`${index * 100}ms`}>
-              <Card className="flex flex-col h-full shadow-md hover:shadow-xl transition-shadow duration-300">
-                <CardHeader>
-                  <CardTitle className="font-headline">{project.title}</CardTitle>
-                  <CardDescription>{project.description}</CardDescription>
-                </CardHeader>
-                <CardContent className="flex-grow">
-                  <div className="flex flex-wrap gap-2">
-                    {project.techStack.map((tech) => (
-                      <Badge key={tech} variant="secondary">{tech}</Badge>
-                    ))}
+        <div className="mx-auto grid gap-8 py-12 sm:grid-cols-1 md:grid-cols-2">
+          {projects.map((project, index) => {
+            const projectImage = PlaceHolderImages.find(p => p.id === project.imageId);
+            return (
+              <AnimateOnScroll key={project.title} delay={`${index * 100}ms`}>
+                <Card className="flex flex-col h-full shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                  {projectImage && (
+                     <div className="relative w-full h-64 bg-muted">
+                        <Image
+                            src={projectImage.imageUrl}
+                            alt={project.title}
+                            data-ai-hint={projectImage.imageHint}
+                            fill
+                            className="object-cover"
+                        />
+                     </div>
+                  )}
+                  <div className="flex flex-col flex-grow">
+                    <CardHeader>
+                      <CardTitle className="font-headline">{project.title}</CardTitle>
+                      <CardDescription>{project.description}</CardDescription>
+                    </CardHeader>
+                    <CardContent className="flex-grow">
+                      <div className="flex flex-wrap gap-2">
+                        {project.techStack.map((tech) => (
+                          <Badge key={tech} variant="secondary">{tech}</Badge>
+                        ))}
+                      </div>
+                    </CardContent>
+                    <CardFooter className="flex justify-between mt-auto">
+                        <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
+                            <Button variant="ghost"><Github className="mr-2 h-4 w-4" /> GitHub</Button>
+                        </Link>
+                        <Link href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                            <Button variant="ghost">Live Demo <ExternalLink className="ml-2 h-4 w-4" /></Button>
+                        </Link>
+                    </CardFooter>
                   </div>
-                </CardContent>
-                <CardFooter className="flex justify-between">
-                    <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-                        <Button variant="ghost"><Github className="mr-2 h-4 w-4" /> GitHub</Button>
-                    </Link>
-                    <Link href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                        <Button variant="ghost">Live Demo <ExternalLink className="ml-2 h-4 w-4" /></Button>
-                    </Link>
-                </CardFooter>
-              </Card>
-            </AnimateOnScroll>
-          ))}
+                </Card>
+              </AnimateOnScroll>
+            )
+          })}
         </div>
       </AnimateOnScroll>
     </section>
