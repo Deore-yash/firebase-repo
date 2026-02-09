@@ -33,8 +33,8 @@
     {
       "id": "health-tracker",
       "description": "A placeholder for the Health Tracker project",
-      "imageUrl": "https://images.unsplash.com/photo-1706550632537-075814d09db1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmaXRuZXNzJTIwY2hhcnR8ZW58MHx8fHwxNzcwNjU0NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "fitness chart"
+      "imageUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1080&q=80",
+      "imageHint": "fitness app"
     },
     {
       "id": "testimonial-1",
