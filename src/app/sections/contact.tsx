@@ -46,7 +46,7 @@ export default function Contact() {
   }, [state, toast]);
 
   return (
-    <section id="contact" className="w-full py-12 md:py-24 lg:py-32 bg-accent dark:bg-accent/50 overflow-hidden">
+    <section id="contact" className="w-full py-12 md:py-24 lg:py-32 overflow-hidden">
       <div className="container grid items-center justify-center gap-4 px-4 text-center md:px-6">
         <AnimateOnScroll animationType="fadeInDown" className="space-y-3">
           <h2 className="font-headline text-3xl font-bold tracking-tighter md:text-4xl/tight">Get in Touch</h2>
@@ -54,7 +54,7 @@ export default function Contact() {
             Have a question or want to work together? Feel free to reach out.
           </p>
         </AnimateOnScroll>
-        <AnimateOnScroll animationType="fadeInUp" delay="200ms" className="mx-auto w-full max-w-sm space-y-4">
+        <AnimateOnScroll animationType="fadeInUp" delay="200ms" className="mx-auto w-full max-w-sm space-y-4 p-8 rounded-lg bg-card/60 backdrop-blur-md border border-border/30 shadow-xl">
           <form ref={formRef} action={dispatch} className="space-y-4 text-left">
             <div className="space-y-2">
               <Label htmlFor="name">Name</Label>

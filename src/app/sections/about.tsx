@@ -4,7 +4,7 @@ import { aboutMe } from '@/lib/data';
 
 export default function About() {
   return (
-    <section id="about" className="w-full py-12 md:py-24 lg:py-32 bg-accent dark:bg-accent/50 overflow-hidden">
+    <section id="about" className="w-full py-12 md:py-24 lg:py-32 overflow-hidden">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid gap-10 lg:grid-cols-2">
           <AnimateOnScroll animationType="fadeInLeft" className="space-y-4">
@@ -21,7 +21,7 @@ export default function About() {
           <AnimateOnScroll animationType="fadeInRight" className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {aboutMe.stats.map((stat, index) => (
               <AnimateOnScroll key={index} animationType="zoomIn" delay={`${index * 150}ms`}>
-                <Card className="text-center h-full flex flex-col justify-center shadow-sm hover:shadow-md transition-shadow">
+                <Card className="text-center h-full flex flex-col justify-center bg-card/60 backdrop-blur-md border border-border/30 shadow-xl transition-shadow">
                   <CardHeader>
                     <CardTitle className="font-headline text-4xl font-bold">
                       {stat.value}

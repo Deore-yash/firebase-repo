@@ -51,6 +51,10 @@ export default function RootLayout({
         )}
       >
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+            <div className="absolute top-0 left-0 -z-10 h-full w-full overflow-hidden">
+                <div className="absolute top-[-20rem] left-[-20rem] w-[50rem] h-[50rem] bg-primary/10 rounded-full blur-3xl animate-blob-1"></div>
+                <div className="absolute bottom-[-15rem] right-[-15rem] w-[40rem] h-[40rem] bg-accent/20 rounded-full blur-3xl animate-blob-2"></div>
+            </div>
             <div className="relative flex min-h-screen flex-col">
                 <SiteHeader />
                 <div className="flex-1">{children}</div>

@@ -46,7 +46,7 @@ export default function Experience() {
                   
                   <div className={`mt-4 flex ${index % 2 === 0 ? 'justify-end' : 'justify-start'}`}>
                     <div className={`w-full md:w-[calc(50%-2rem)] ${index % 2 === 0 ? 'md:mr-[2rem]' : 'md:ml-[2rem]'}`}>
-                      <Card className="shadow-md hover:shadow-xl transition-shadow duration-300">
+                      <Card className="bg-card/60 backdrop-blur-md border border-border/30 shadow-xl transition-shadow duration-300">
                         <CardHeader>
                           <CardTitle className="font-headline">{item.title}</CardTitle>
                           <p className="text-sm text-muted-foreground">{item.institution}</p>

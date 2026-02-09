@@ -10,7 +10,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Portfolio() {
   return (
-    <section id="portfolio" className="w-full py-12 md:py-24 lg:py-32 bg-accent dark:bg-accent/50 overflow-hidden">
+    <section id="portfolio" className="w-full py-12 md:py-24 lg:py-32 overflow-hidden">
       <div className="container mx-auto px-4 md:px-6">
         <AnimateOnScroll animationType="fadeInDown" className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
@@ -25,7 +25,7 @@ export default function Portfolio() {
             const projectImage = PlaceHolderImages.find(p => p.id === project.imageId);
             return (
               <AnimateOnScroll key={project.title} animationType="fadeInUp" delay={`${index * 150}ms`}>
-                <Card className="flex flex-col h-full shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                <Card className="flex flex-col h-full bg-card/60 backdrop-blur-md border border-border/30 shadow-xl transition-shadow duration-300 overflow-hidden">
                   {projectImage && (
                      <div className="relative w-full h-64 bg-muted">
                         <Image

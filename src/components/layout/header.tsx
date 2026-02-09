@@ -29,7 +29,7 @@ export default function SiteHeader() {
       className={cn(
         'sticky top-0 z-50 w-full border-b border-transparent transition-all duration-300',
         isScrolled
-          ? 'border-border/40 bg-background/95 backdrop-blur-sm shadow-md'
+          ? 'border-border/40 bg-background/80 backdrop-blur-md shadow-md'
           : 'bg-transparent'
       )}
     >

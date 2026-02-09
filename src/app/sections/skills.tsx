@@ -17,7 +17,7 @@ export default function Skills() {
         <div className="mx-auto grid max-w-5xl grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 py-12">
           {skills.map((skill, index) => (
             <AnimateOnScroll key={skill.name} animationType="zoomIn" delay={`${index * 75}ms`}>
-                <div className="group flex flex-col items-center justify-center gap-2 p-4 rounded-lg border bg-card hover:bg-accent/50 dark:hover:bg-accent/80 transition-colors h-full">
+                <div className="group flex flex-col items-center justify-center gap-2 p-4 rounded-lg border border-border/30 bg-card/60 backdrop-blur-md hover:bg-card/80 transition-colors h-full">
                     <skill.icon />
                     <p className="text-sm font-medium text-center">{skill.name}</p>
                 </div>

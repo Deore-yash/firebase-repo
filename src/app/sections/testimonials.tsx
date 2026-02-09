@@ -38,7 +38,7 @@ export default function Testimonials() {
                 return (
                     <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                         <div className="p-1">
-                        <Card className="h-full flex flex-col justify-between shadow-md hover:shadow-lg transition-shadow">
+                        <Card className="h-full flex flex-col justify-between bg-card/60 backdrop-blur-md border border-border/30 shadow-xl transition-shadow">
                             <CardContent className="p-6 flex flex-col items-center text-center">
                                 <Quote className="w-10 h-10 text-primary mb-4" />
                                 <p className="text-muted-foreground italic mb-6">"{testimonial.quote}"</p>
