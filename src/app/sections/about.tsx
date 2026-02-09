@@ -21,7 +21,7 @@ export default function About() {
           <AnimateOnScroll animationType="fadeInRight" className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             {aboutMe.stats.map((stat, index) => (
               <AnimateOnScroll key={index} animationType="zoomIn" delay={`${index * 150}ms`}>
-                <Card className="text-center h-full flex flex-col justify-center bg-card/60 backdrop-blur-md border border-border/30 shadow-xl transition-shadow">
+                <Card className="text-center h-full flex flex-col justify-center bg-card/60 backdrop-blur-lg border border-border/30 shadow-xl transition-shadow">
                   <CardHeader>
                     <CardTitle className="font-headline text-4xl font-bold">
                       {stat.value}

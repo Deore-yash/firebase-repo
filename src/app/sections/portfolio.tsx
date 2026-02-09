@@ -25,7 +25,7 @@ export default function Portfolio() {
             const projectImage = PlaceHolderImages.find(p => p.id === project.imageId);
             return (
               <AnimateOnScroll key={project.title} animationType="fadeInUp" delay={`${index * 150}ms`}>
-                <Card className="flex flex-col h-full bg-card/60 backdrop-blur-md border border-border/30 shadow-xl transition-shadow duration-300 overflow-hidden">
+                <Card className="flex flex-col h-full bg-card/60 backdrop-blur-lg border border-border/30 shadow-xl transition-shadow duration-300 overflow-hidden">
                   {projectImage && (
                      <div className="relative w-full h-64 bg-muted">
                         <Image

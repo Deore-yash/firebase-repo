@@ -54,7 +54,7 @@ export default function Contact() {
             Have a question or want to work together? Feel free to reach out.
           </p>
         </AnimateOnScroll>
-        <AnimateOnScroll animationType="fadeInUp" delay="200ms" className="mx-auto w-full max-w-sm space-y-4 p-8 rounded-lg bg-card/60 backdrop-blur-md border border-border/30 shadow-xl">
+        <AnimateOnScroll animationType="fadeInUp" delay="200ms" className="mx-auto w-full max-w-sm space-y-4 p-8 rounded-lg bg-card/60 backdrop-blur-lg border border-border/30 shadow-xl">
           <form ref={formRef} action={dispatch} className="space-y-4 text-left">
             <div className="space-y-2">
               <Label htmlFor="name">Name</Label>
