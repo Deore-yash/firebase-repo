@@ -65,6 +65,14 @@ export const skills = [
 
 export const projects = [
   {
+    title: 'GitHub Actions Automation',
+    description:
+      'Created a CI/CD pipeline using GitHub Actions to automate testing and deployment for a web application. This project demonstrates proficiency in automating development workflows.',
+    techStack: ['GitHub Actions', 'YAML', 'CI/CD'],
+    githubUrl: 'https://github.com/yashdeore/actions-demo',
+    liveUrl: 'https://github.com/yashdeore/actions-demo',
+  },
+  {
     title: 'E-Commerce Platform',
     description:
       'A full-featured e-commerce website with product listings, user authentication, and a shopping cart, built with the MERN stack.',
