@@ -70,8 +70,8 @@ export const projects = [
     description:
       'Created a CI/CD pipeline using GitHub Actions to automate testing and deployment for a web application. This project demonstrates proficiency in automating development workflows.',
     techStack: ['GitHub Actions', 'YAML', 'CI/CD'],
-    githubUrl: 'https://github.com/yashdeore/actions-demo',
-    liveUrl: 'https://github.com/yashdeore/actions-demo',
+    githubUrl: 'https://github.com/yashdeore',
+    liveUrl: 'https://github.com/yashdeore',
     imageId: 'github-actions'
   },
   {
@@ -79,8 +79,8 @@ export const projects = [
     description:
       'A full-featured e-commerce website with product listings, user authentication, and a shopping cart, built with the MERN stack.',
     techStack: ['React', 'Node.js', 'Express', 'MongoDB'],
-    githubUrl: 'https://github.com/yashdeore/ecommerce',
-    liveUrl: 'https://github.com/yashdeore/ecommerce',
+    githubUrl: 'https://github.com/yashdeore',
+    liveUrl: 'https://github.com/yashdeore',
     imageId: 'ecommerce-platform'
   },
   {
@@ -88,8 +88,8 @@ export const projects = [
     description:
       'My personal portfolio site (the one you are looking at!) built with Next.js and Tailwind CSS to showcase my skills and projects.',
     techStack: ['Next.js', 'Tailwind CSS', 'TypeScript'],
-    githubUrl: 'https://github.com/yashdeore/portfolio-nextjs',
-    liveUrl: 'https://github.com/yashdeore/portfolio-nextjs',
+    githubUrl: 'https://github.com/yashdeore',
+    liveUrl: 'https://github.com/yashdeore',
     imageId: 'portfolio-website'
   },
   {
@@ -97,8 +97,8 @@ export const projects = [
     description:
       'A web application to monitor daily health metrics, track fitness goals, and visualize progress over time.',
     techStack: ['React', 'Chart.js', 'Firebase'],
-    githubUrl: 'https://github.com/yashdeore/health-tracker',
-    liveUrl: 'https://github.com/yashdeore/health-tracker',
+    githubUrl: 'https://github.com/yashdeore',
+    liveUrl: 'https://github.com/yashdeore',
     imageId: 'health-tracker'
   },
 ];
