@@ -93,14 +93,6 @@ export const projects = [
     imageId: 'portfolio-website'
   },
   {
-    title: 'Task Management App',
-    description: 'A simple and intuitive task management application to help users organize their daily tasks, set priorities, and track progress.',
-    techStack: ['React', 'Firebase', 'Chakra UI'],
-    githubUrl: 'https://github.com/yashdeore/task-manager',
-    liveUrl: 'https://github.com/yashdeore/task-manager',
-    imageId: 'task-manager'
-  },
-  {
     title: 'Health Tracker Web',
     description:
       'A web application to monitor daily health metrics, track fitness goals, and visualize progress over time.',
@@ -124,14 +116,14 @@ export const experience = [
     type: 'Work',
     title: 'Geo-Fencing Tracker Project',
     institution: 'Personal Project',
-    period: '2024',
+    period: '2025',
     description: 'Developed a real-time geo-fencing tracker application. This project involved setting up location-based triggers and notifications, providing valuable experience in working with location services and background processing.',
   },
   {
     type: 'Community',
     title: 'Firebase Studio Live App Build',
     institution: 'GDG Nashik',
-    period: '2024',
+    period: '2026',
     description: 'Presented a live app-building session at GDG Nashik using Firebase Studio, showcasing the platform\'s capabilities for rapid development. I built a functional application from scratch on stage, demonstrating my ability to quickly prototype and deliver solutions in a high-pressure environment.',
   },
   {
