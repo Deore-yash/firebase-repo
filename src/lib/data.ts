@@ -123,11 +123,11 @@ export const experience = [
   },
   {
     type: 'Community',
-    title: 'Core Team Member, Google Developer Groups (GDG) Nashik',
+    title: 'App Development Showcase',
     institution: 'GDG Nashik',
-    period: '2022 - Present',
+    period: '2024',
     description:
-      'Organized and conducted workshops on web development technologies like React and Firebase. Helped grow the local developer community.',
+      'Represented a leading role in app development at GDG Nashik, building and presenting applications created with Firebase Studio.',
   },
   {
     type: 'Community',
