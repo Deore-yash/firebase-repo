@@ -32,7 +32,9 @@ export function AnimateOnScroll({ children, className, delay = '0ms' }: AnimateO
     observer.observe(element);
 
     return () => {
-      observer.unobserve(element);
+      if (element) {
+        observer.unobserve(element);
+      }
     };
   }, []);
 
