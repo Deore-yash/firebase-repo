@@ -76,7 +76,7 @@ export const projects = [
       'My personal portfolio site (the one you are looking at!) built with Next.js and Tailwind CSS to showcase my skills and projects.',
     techStack: ['Next.js', 'Tailwind CSS', 'TypeScript'],
     githubUrl: 'https://github.com/yashdeore/portfolio-nextjs',
-    liveUrl: 'https://yash-deore-portfolio.com',
+    liveUrl: 'https://github.com/yashdeore/portfolio-nextjs',
   },
   {
     title: 'Task Management App',
@@ -100,7 +100,7 @@ export const experience = [
     type: 'Education',
     title: 'Bachelor of Engineering in Electronics and Computer Engineering',
     institution: 'University of Pune',
-    period: '2020 - 2024',
+    period: '2024 - 2028',
     description:
       'Studying a mix of hardware and software, from digital logic design and microcontrollers to data structures, algorithms, and web development.',
   },
