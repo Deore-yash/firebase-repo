@@ -9,8 +9,8 @@
     {
       "id": "github-actions",
       "description": "A placeholder for the GitHub Actions project",
-      "imageUrl": "https://images.unsplash.com/photo-1706977535940-cfbec2b61ec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9qZWN0JTIwYXV0b21hdGlvbnxlbnwwfHx8fDE3NzA2NTQ1Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "project automation"
+      "imageUrl": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=1080&q=80",
+      "imageHint": "code automation"
     },
     {
       "id": "ecommerce-platform",
