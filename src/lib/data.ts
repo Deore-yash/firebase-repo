@@ -129,10 +129,10 @@ export const experience = [
   },
   {
     type: 'Community',
-    title: 'App Development Showcase',
+    title: 'Firebase Studio Live App Build',
     institution: 'GDG Nashik',
     period: '2024',
-    description: 'Took a leading role in an app development showcase at GDG Nashik, where I demonstrated rapid application development by building and presenting a live, functional application using Firebase Studio. This highlighted my ability to quickly prototype and deliver solutions in a dynamic setting.',
+    description: 'Presented a live app-building session at GDG Nashik using Firebase Studio, showcasing the platform\'s capabilities for rapid development. I built a functional application from scratch on stage, demonstrating my ability to quickly prototype and deliver solutions in a high-pressure environment.',
   },
   {
     type: 'Community',
