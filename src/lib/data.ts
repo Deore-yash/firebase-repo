@@ -116,10 +116,10 @@ export const experience = [
   },
   {
     type: 'Work',
-    title: 'Front-End Developer Intern',
-    institution: 'Tech Solutions Inc.',
+    title: 'Geo-Fencing Tracker Project',
+    institution: 'Personal Project',
     period: 'Summer 2023',
-    description: 'Worked on the redesign of the company\'s main dashboard using React and TypeScript. Implemented new features, fixed bugs, and improved the overall user experience under the guidance of senior developers.',
+    description: 'Developed a real-time geo-fencing tracker application. This project involved setting up location-based triggers and notifications, providing valuable experience in working with location services and background processing.',
   },
   {
     type: 'Community',
