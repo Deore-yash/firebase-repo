@@ -127,7 +127,7 @@ export const experience = [
     institution: 'GDG Nashik',
     period: '2024',
     description:
-      'Represented a leading role in app development at GDG Nashik, building and presenting applications created with Firebase Studio.',
+      'Took a leading role in an app development showcase at GDG Nashik, where I demonstrated rapid application development by building and presenting a live, functional application using Firebase Studio. This highlighted my ability to quickly prototype and deliver solutions in a dynamic setting.',
   },
   {
     type: 'Community',
