@@ -46,15 +46,15 @@ export default function Contact() {
   }, [state, toast]);
 
   return (
-    <section id="contact" className="w-full py-12 md:py-24 lg:py-32 bg-accent dark:bg-accent/50">
-      <AnimateOnScroll className="container grid items-center justify-center gap-4 px-4 text-center md:px-6">
-        <div className="space-y-3">
+    <section id="contact" className="w-full py-12 md:py-24 lg:py-32 bg-accent dark:bg-accent/50 overflow-hidden">
+      <div className="container grid items-center justify-center gap-4 px-4 text-center md:px-6">
+        <AnimateOnScroll animationType="fadeInDown" className="space-y-3">
           <h2 className="font-headline text-3xl font-bold tracking-tighter md:text-4xl/tight">Get in Touch</h2>
           <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
             Have a question or want to work together? Feel free to reach out.
           </p>
-        </div>
-        <div className="mx-auto w-full max-w-sm space-y-4">
+        </AnimateOnScroll>
+        <AnimateOnScroll animationType="fadeInUp" delay="200ms" className="mx-auto w-full max-w-sm space-y-4">
           <form ref={formRef} action={dispatch} className="space-y-4 text-left">
             <div className="space-y-2">
               <Label htmlFor="name">Name</Label>
@@ -84,8 +84,8 @@ export default function Contact() {
                 <Mail className="h-7 w-7 transition-colors hover:text-primary" />
             </Link>
           </div>
-        </div>
-      </AnimateOnScroll>
+        </AnimateOnScroll>
+      </div>
     </section>
   );
 }

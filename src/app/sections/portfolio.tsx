@@ -10,21 +10,21 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Portfolio() {
   return (
-    <section id="portfolio" className="w-full py-12 md:py-24 lg:py-32 bg-accent dark:bg-accent/50">
-      <AnimateOnScroll className="container mx-auto px-4 md:px-6">
-        <div className="flex flex-col items-center justify-center space-y-4 text-center">
+    <section id="portfolio" className="w-full py-12 md:py-24 lg:py-32 bg-accent dark:bg-accent/50 overflow-hidden">
+      <div className="container mx-auto px-4 md:px-6">
+        <AnimateOnScroll animationType="fadeInDown" className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">Featured Projects</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
               Here are some of the projects I've worked on. Explore them to see my skills in action.
             </p>
           </div>
-        </div>
+        </AnimateOnScroll>
         <div className="mx-auto grid gap-8 py-12 sm:grid-cols-1 md:grid-cols-2">
           {projects.map((project, index) => {
             const projectImage = PlaceHolderImages.find(p => p.id === project.imageId);
             return (
-              <AnimateOnScroll key={project.title} delay={`${index * 100}ms`}>
+              <AnimateOnScroll key={project.title} animationType="fadeInUp" delay={`${index * 150}ms`}>
                 <Card className="flex flex-col h-full shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden">
                   {projectImage && (
                      <div className="relative w-full h-64 bg-muted">
@@ -63,7 +63,7 @@ export default function Portfolio() {
             )
           })}
         </div>
-      </AnimateOnScroll>
+      </div>
     </section>
   );
 }

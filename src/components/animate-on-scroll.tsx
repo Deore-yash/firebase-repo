@@ -7,9 +7,15 @@ interface AnimateOnScrollProps {
   children: ReactNode;
   className?: string;
   delay?: string;
+  animationType?: 'fadeInUp' | 'fadeInDown' | 'fadeInLeft' | 'fadeInRight' | 'zoomIn' | 'fadeIn';
 }
 
-export function AnimateOnScroll({ children, className, delay = '0ms' }: AnimateOnScrollProps) {
+export function AnimateOnScroll({
+  children,
+  className,
+  delay = '0ms',
+  animationType = 'fadeInUp',
+}: AnimateOnScrollProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -38,12 +44,30 @@ export function AnimateOnScroll({ children, className, delay = '0ms' }: AnimateO
     };
   }, []);
 
+  const animationClasses = {
+    fadeInUp: 'opacity-0 translate-y-8',
+    fadeInDown: 'opacity-0 -translate-y-8',
+    fadeInLeft: 'opacity-0 -translate-x-8',
+    fadeInRight: 'opacity-0 translate-x-8',
+    zoomIn: 'opacity-0 scale-95',
+    fadeIn: 'opacity-0',
+  };
+
+  const visibleClasses = {
+    fadeInUp: 'opacity-100 translate-y-0',
+    fadeInDown: 'opacity-100 translate-y-0',
+    fadeInLeft: 'opacity-100 translate-x-0',
+    fadeInRight: 'opacity-100 translate-x-0',
+    zoomIn: 'opacity-100 scale-100',
+    fadeIn: 'opacity-100',
+  };
+
   return (
     <div
       ref={ref}
       className={cn(
         'transition-all ease-out duration-1000',
-        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8',
+        isVisible ? visibleClasses[animationType] : animationClasses[animationType],
         className
       )}
       style={{ transitionDelay: delay }}

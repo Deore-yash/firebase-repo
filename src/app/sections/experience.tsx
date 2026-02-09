@@ -12,10 +12,10 @@ const iconMap = {
 
 export default function Experience() {
   return (
-    <section id="experience" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="experience" className="w-full py-12 md:py-24 lg:py-32 overflow-hidden">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
-          <AnimateOnScroll>
+          <AnimateOnScroll animationType="fadeInDown">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">My Journey</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
               A timeline of my educational background and community contributions.
@@ -28,7 +28,7 @@ export default function Experience() {
           
           <div className="space-y-12">
             {experience.map((item, index) => (
-              <AnimateOnScroll key={index}>
+              <AnimateOnScroll key={index} animationType={index % 2 === 0 ? 'fadeInRight' : 'fadeInLeft'}>
                 <div className="relative">
                   <div className="flex items-center">
                     <div className={
