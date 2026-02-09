@@ -20,7 +20,7 @@ export const siteConfig = {
   email: 'yash.deore@example.com',
   socials: {
     github: 'https://github.com/yashdeore',
-    linkedin: 'https://www.linkedin.com/in/yashdeore/',
+    linkedin: 'https://www.linkedin.com/in/yash-deore-0450ba308/',
   },
 };
 
