@@ -96,12 +96,12 @@ export const projects = [
     liveUrl: 'https://github.com/yashdeore/task-manager',
   },
   {
-    title: 'Weather App',
+    title: 'Health Tracker Web',
     description:
-      'A simple and clean weather application that provides real-time weather data for any city using the OpenWeatherMap API.',
-    techStack: ['React', 'API Integration'],
-    githubUrl: 'https://github.com/yashdeore/weather-app',
-    liveUrl: 'https://github.com/yashdeore/weather-app',
+      'A web application to monitor daily health metrics, track fitness goals, and visualize progress over time.',
+    techStack: ['React', 'Chart.js', 'Firebase'],
+    githubUrl: 'https://github.com/yashdeore/health-tracker',
+    liveUrl: 'https://github.com/yashdeore/health-tracker',
   },
 ];
 
