@@ -11,6 +11,7 @@ import {
   TypeScriptIcon,
   MongoDbIcon,
   ExpressIcon,
+  GithubActionsIcon,
 } from '@/components/tech-icon';
 
 export const siteConfig = {
@@ -59,6 +60,7 @@ export const skills = [
   { name: 'MongoDB', icon: MongoDbIcon },
   { name: 'Firebase', icon: FirebaseIcon },
   { name: 'Git', icon: GitIcon },
+  { name: 'GitHub Actions', icon: GithubActionsIcon },
 ];
 
 export const projects = [
@@ -123,7 +125,7 @@ export const experience = [
     type: 'Community',
     title: 'Hackathon Participant, Smart India Hackathon',
     institution: 'Ministry of Education',
-    period: '2023',
+    period: '2024',
     description:
       'Collaborated in a team to build a prototype for a real-world problem statement, honing skills in teamwork, problem-solving, and rapid development.',
   },
