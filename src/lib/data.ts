@@ -68,7 +68,7 @@ export const projects = [
       'A full-featured e-commerce website with product listings, user authentication, and a shopping cart, built with the MERN stack.',
     techStack: ['React', 'Node.js', 'Express', 'MongoDB'],
     githubUrl: 'https://github.com/yashdeore/ecommerce',
-    liveUrl: 'https://yash-ecommerce.example.com',
+    liveUrl: 'https://github.com/yashdeore/ecommerce',
   },
   {
     title: 'Portfolio Website',
@@ -83,7 +83,7 @@ export const projects = [
     description: 'A simple and intuitive task management application to help users organize their daily tasks, set priorities, and track progress.',
     techStack: ['React', 'Firebase', 'Chakra UI'],
     githubUrl: 'https://github.com/yashdeore/task-manager',
-    liveUrl: 'https://yash-tasks.example.com',
+    liveUrl: 'https://github.com/yashdeore/task-manager',
   },
   {
     title: 'Weather App',
@@ -91,7 +91,7 @@ export const projects = [
       'A simple and clean weather application that provides real-time weather data for any city using the OpenWeatherMap API.',
     techStack: ['React', 'API Integration'],
     githubUrl: 'https://github.com/yashdeore/weather-app',
-    liveUrl: 'https://yash-weather.example.com',
+    liveUrl: 'https://github.com/yashdeore/weather-app',
   },
 ];
 
