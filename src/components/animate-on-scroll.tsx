@@ -66,7 +66,7 @@ export function AnimateOnScroll({
     <div
       ref={ref}
       className={cn(
-        'transition-all ease-out duration-1000',
+        'transition-all ease-in-out duration-700',
         isVisible ? visibleClasses[animationType] : animationClasses[animationType],
         className
       )}
