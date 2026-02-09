@@ -118,7 +118,7 @@ export const experience = [
     type: 'Work',
     title: 'Geo-Fencing Tracker Project',
     institution: 'Personal Project',
-    period: 'Summer 2023',
+    period: '2024',
     description: 'Developed a real-time geo-fencing tracker application. This project involved setting up location-based triggers and notifications, providing valuable experience in working with location services and background processing.',
   },
   {
