@@ -13,24 +13,12 @@ import { ThemeToggle } from '@/components/theme-toggle';
 import { Logo } from '@/components/logo';
 
 export default function SiteHeader() {
-  const [isScrolled, setIsScrolled] = React.useState(false);
   const [open, setOpen] = React.useState(false);
-
-  React.useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
 
   return (
     <header
       className={cn(
-        'sticky top-0 z-50 w-full border-b border-transparent transition-all duration-300',
-        isScrolled
-          ? 'border-border/40 bg-background/80 backdrop-blur-lg shadow-md'
-          : 'bg-transparent'
+        'sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-lg shadow-md'
       )}
     >
       <div className="container flex h-16 items-center">
