@@ -20,7 +20,7 @@ export const siteConfig = {
   location: 'Nashik, Maharashtra, India',
   email: 'yash.deore@example.com',
   socials: {
-    github: 'https://github.com/yashdeore',
+    github: 'https://github.com/Deore-yash',
     linkedin: 'https://www.linkedin.com/in/yash-deore-0450ba308/',
   },
 };
@@ -70,8 +70,8 @@ export const projects = [
     description:
       'Created a CI/CD pipeline using GitHub Actions to automate testing and deployment for a web application. This project demonstrates proficiency in automating development workflows.',
     techStack: ['GitHub Actions', 'YAML', 'CI/CD'],
-    githubUrl: 'https://github.com/yashdeore',
-    liveUrl: 'https://github.com/yashdeore',
+    githubUrl: 'https://github.com/Deore-yash/protfolio',
+    liveUrl: 'https://github.com/Deore-yash/protfolio',
     imageId: 'github-actions'
   },
   {
@@ -79,8 +79,8 @@ export const projects = [
     description:
       'A full-featured e-commerce website with product listings, user authentication, and a shopping cart, built with the MERN stack.',
     techStack: ['React', 'Node.js', 'Express', 'MongoDB'],
-    githubUrl: 'https://github.com/yashdeore',
-    liveUrl: 'https://github.com/yashdeore',
+    githubUrl: 'https://github.com/Deore-yash/protfolio',
+    liveUrl: 'https://github.com/Deore-yash/protfolio',
     imageId: 'ecommerce-platform'
   },
   {
@@ -88,8 +88,8 @@ export const projects = [
     description:
       'My personal portfolio site (the one you are looking at!) built with Next.js and Tailwind CSS to showcase my skills and projects.',
     techStack: ['Next.js', 'Tailwind CSS', 'TypeScript'],
-    githubUrl: 'https://github.com/yashdeore',
-    liveUrl: 'https://github.com/yashdeore',
+    githubUrl: 'https://github.com/Deore-yash/protfolio',
+    liveUrl: 'https://github.com/Deore-yash/protfolio',
     imageId: 'portfolio-website'
   },
   {
@@ -97,8 +97,8 @@ export const projects = [
     description:
       'A web application to monitor daily health metrics, track fitness goals, and visualize progress over time.',
     techStack: ['React', 'Chart.js', 'Firebase'],
-    githubUrl: 'https://github.com/yashdeore',
-    liveUrl: 'https://github.com/yashdeore',
+    githubUrl: 'https://github.com/Deore-yash/protfolio',
+    liveUrl: 'https://github.com/Deore-yash/protfolio',
     imageId: 'health-tracker'
   },
 ];
